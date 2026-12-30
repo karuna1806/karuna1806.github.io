@@ -330,7 +330,8 @@
       can i download it | where is the code for caller bench | is there a demo | demo link | can i try it | github link for your projects |
       can i look at the source | i'd like to review some of your work before we talk, where can i read it | show me the repo |
       can you share the caller bench code with me | where is the source for the knowledge agent | pls send code | any of your projects are open for reading |
-      is the british english project open source | code for the speech test`,
+      is the british english project open source | code for the speech test |
+      github link for british english recognition | code for british english recognition | where is the recognition code | is the code private | is the recognition code public`,
     cloud: `
       aws | cloud | cloud experience | amazon web services | cloud platforms | cloud infrastructure | cloud skills | have you used amazon | cloud hosting |
       run things in the cloud | aws experience | cloud engineer | aws cloud | aws skills | cloud computing | cloud services | aws server |

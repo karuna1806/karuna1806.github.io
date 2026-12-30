@@ -70,7 +70,7 @@
     { id: "limits", at: "bench-limits", from: "UK Caller Bench", q: "Where does Caller Bench fall short?",
       say: "The calls are typed, the people are made up, and no real caller has tried it yet. If a caller says yes without listening, it still gets 50 calls in 272 wrong." },
     { id: "code", at: "projects", from: "Built in my own time", q: "Can I see your code?",
-      say: "The Personal Knowledge Agent is on GitHub. British English recognition and UK Caller Bench share a private repository while I finish testing, so ask me if you would like to see it." },
+      say: "All three projects are on GitHub, and anyone can read the code. British English recognition and UK Caller Bench share one repository, and the Personal Knowledge Agent has its own." },
     { id: "cloud", at: "tools", from: "What I work with", q: "Do you know AWS?",
       say: "Only the basics of AWS so far. I have run one app of my own on one server." },
     { id: "ml", at: "msc", from: "Experience and education", q: "Have you done classic machine learning?",

@@ -66,6 +66,16 @@ test("every lamp has its recordings, its sentence and what the model wrote", () 
   }
 });
 
+test("each of the three projects links to its public code", () => {
+  const code = { "british-english": "uk-caller-bench", "caller-bench": "uk-caller-bench", "knowledge-agent": "personal-knowledge-agent" };
+  for (const [id, repository] of Object.entries(code)) {
+    const project = html.slice(html.indexOf(`<article class="project" id="${id}">`), html.indexOf("</article>", html.indexOf(`<article class="project" id="${id}">`)));
+    assert.ok(project.includes(`<a class="go" href="https://github.com/karuna1806/${repository}">`), id);
+  }
+  assert.equal(html.split('<article class="project"').length - 1, 3);
+  assert.doesNotMatch(text + ANSWERS.map((a) => a.say).join(" "), /private repository|code is private/);
+});
+
 test("every lamp in the list of what I built says the same as its words", () => {
   const list = html.slice(html.indexOf('<ul class="built">'), html.indexOf("</ul>", html.indexOf('<ul class="built">')));
   const states = { on: "Live", half: "Partly live", "": "Built, not live" };
